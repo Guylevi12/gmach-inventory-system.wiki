@@ -104,3 +104,5 @@
    - Real-time availability tracking
    - Maintenance status tracking
    - Automatic notifications
+
+![Use Case Diagram] (https://github.com/user-attachments/assets/03b3f0a1-f20e-4778-a991-cf99d324279f)
