@@ -1,0 +1,28 @@
+# Gmach Management System
+
+Welcome to the Gmach Management System project wiki! This system is designed to manage lending and borrowing of items for community events.
+
+## Quick Navigation
+- [Project Overview](./Project-Overview)
+- [System Requirements](./System-Requirements)
+- [Architecture Design](./Architecture-Design)
+- [Risk Assessment](./Risk-Assessment)
+
+## Project Status
+🚀 Currently in development
+
+## Key Features
+- Multi-language support (Hebrew, English, Arabic)
+- Barcode scanning integration
+- Event scheduling and conflict prevention
+- Inventory management
+- User role management
+
+## Getting Started
+1. Check the [Project Overview](./Project-Overview) for background information
+2. Review the [System Requirements](./System-Requirements) for detailed specifications
+3. Understand the system design in [Architecture Design](./Architecture-Design)
+4. Review potential risks in [Risk Assessment](./Risk-Assessment)
+
+## Contact
+For any questions or concerns, please open an issue in the GitHub repository.
