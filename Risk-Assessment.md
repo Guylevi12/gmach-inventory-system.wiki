@@ -3,8 +3,7 @@
 | Sort | Name | Description / Impact | Owner | Prob (%) | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan | Status |
 |------|------|---------------------|--------|-----------|-------------------|------------|-----------------------------------|---------|
 | 1 | User Complications With the System | Users struggling with new system features and multilingual interface | Customer Satisfaction Team | 50% | M | 3 | - Comfortable and User-friendly interface\n- Detailed documentation in multiple languages\n- User feedback system\n- Phased rollout approach | Not Started |
-| 2 | System Downtime | Service interruption during updates or maintenance | Operations Team | 30% | H | 2 | - Regular maintenance schedule\n-
-Implement a widespread message signaling an update is in progress\n- Provide temporary humane assistance while the system is down | Not Started |
+| 2 | System Downtime | Service interruption during updates or maintenance | Operations Team | 30% | H | 2 | - Regular maintenance schedule\n- Implement a widespread message signaling an update is in progress\n- Provide temporary humane assistance while the system is down | Not Started |
 | 3 | Integration Failures | Issues with barcode scanner and SMS notification services | Integration Team | 40% | M | 3 | - Thorough integration testing\n- Fallback notification methods\n- Service monitoring\n- Regular vendor communication | Not Started |
 | 4 | Data Loss | Accidental deletion or corruption of critical data | Database Team | 20% | VH | 2 | - Regular automated backups\n- Point-in-time recovery capability\n- Audit logging\n- Data validation checks | Not Started |
 | 5 | Scalability Issues | System unable to handle growing number of items and bookings | Technical Team | 60% | H | 2 | - Scalable architecture design\n- Load testing\n- Performance monitoring\n- Resource scaling plan\n- Multiple performance and load testing\n-| Not Started |
