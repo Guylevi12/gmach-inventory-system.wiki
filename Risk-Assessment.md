@@ -10,10 +10,10 @@
 
 
 ## Risk Code Legend
-- 1: Critical Risk (Red)
-- 2: High Risk (Orange)
-- 3: Medium Risk (Yellow)
-- 4: Low Risk (Green)
+- 1: Critical Risk
+- 2: High Risk
+- 3: Medium Risk
+- 4: Low Risk
 
 ## Priority Categories
 - VH: Very High Impact
