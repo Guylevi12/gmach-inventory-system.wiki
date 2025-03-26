@@ -31,7 +31,7 @@
    - Update product information
    - Manage product categories
 
-3. **Login (התחברות)**
+3. **Login **
    - Secure system access
    - Role-based authentication
 
