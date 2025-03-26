@@ -1,6 +1,8 @@
 # Use Case Documentation
 
-![Use Case Diagram] (https://github.com/user-attachments/assets/03b3f0a1-f20e-4778-a991-cf99d324279f)
+![Use Case Diagram] (
+![Screenshot 2025-03-26 190203](https://github.com/user-attachments/assets/ff5197a4-d3fb-4d07-893c-970250bcb1e2)
+)
 
 ## System Actors
 1. **Administrative Manager **
