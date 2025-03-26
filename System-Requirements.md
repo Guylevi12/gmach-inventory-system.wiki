@@ -6,12 +6,9 @@
 - The system shall provide login functionality using a username and password.
 - Upon login, users will be redirected to role-based dashboards.
 - The system will support **three user roles**:
-  - **Administrative Manager** – full access: inventory management, user management, bookings, and reporting.
-  - **Gmach Manager** – limited access: view and approve bookings, mark returned or damaged items.
+  - **Administrative Manager** – full access: assigning Gmach managers, inventory management, user management, view and approve bookings, and reporting, mark returned or damaged items.
+  - **Gmach Manager** – limited access: inventory management, view and approve bookings, mark returned or damaged items.
   - **Gmach User** – basic access: login, view catalog, and request item bookings.
-
-> ⚠️ This replaces the former “two-level management system” definition to reflect the actual use case diagram.
-
 ---
 
 ### 🌐 Multilingual Support
@@ -55,13 +52,7 @@
 
 ---
 
-### 📲 Communication
-- The system shall send SMS confirmations to users upon booking approval.
-- An external SMS gateway shall be used to deliver messages reliably.
-
----
-
 ### 🧰 Maintainability
-- The system shall support **zero-downtime** updates for routine maintenance.
+- The system shall support **up to no more than 1 day** for updates for routine maintenance.
 - Admins shall be able to update product details and content without interrupting active users.
 
