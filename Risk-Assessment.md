@@ -1,12 +1,12 @@
-# Risk Management Plan - Gmach Management System
+# Risk Management Plan - Gmach Management System (Early Stage)
 
 | Sort | Name | Description / Impact | Owner | Prob (%) | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan | Status |
-|------|------|---------------------|--------|-----------|-------------------|------------|-----------------------------------|---------|
-| 1 | User Complications With the System | Users struggling with new system features and multilingual interface | Customer Satisfaction Team | 50% | M | 3 | - Comfortable and User-friendly interface\n- Detailed documentation in multiple languages\n- User feedback system\n- Phased rollout approach | Not Started |
-| 2 | System Downtime | Service interruption during updates or maintenance | Operations Team | 30% | H | 2 | - Regular maintenance schedule\n- Implement a widespread message signaling an update is in progress\n- Provide temporary humane assistance while the system is down | Not Started |
-| 3 | Integration Failures | Issues with barcode scanner and SMS notification services | Integration Team | 40% | M | 3 | - Thorough integration testing\n- Fallback notification methods\n- Service monitoring\n- Regular vendor communication | Not Started |
-| 4 | Data Loss | Accidental deletion or corruption of critical data | Database Team | 20% | VH | 2 | - Regular automated backups\n- Point-in-time recovery capability\n- Audit logging\n- Data validation checks | Not Started |
-| 5 | Scalability Issues | System unable to handle growing number of items and bookings | Technical Team | 60% | H | 2 | - Scalable architecture design\n- Load testing\n- Performance monitoring\n- Resource scaling plan\n- Multiple performance and load testing\n-| Not Started |
+|------|------|-----------------------|--------|-----------|-------------------|------------|-------------------------------------|---------|
+| 1 | Unclear Requirements | Misunderstanding client needs may lead to incorrect system features | Team Lead | 70% | VH | R-E01 | - Schedule regular meetings with the client\n- Confirm expectations via documented summaries | In progress |
+| 2 | Team Coordination Issues | Lack of coordination may delay task completion and reduce productivity | Project Manager | 60% | H | R-E02 | - Use shared task board (e.g., Trello/GitHub)\n- Weekly meetings for alignment and updates | Not yet implemented |
+| 3 | Academic Overload | Upcoming exams or coursework might interfere with project deadlines | All team members | 80% | M | R-E03 | - Adjust timeline with buffer\n- Allocate tasks based on availability | Identified |
+| 4 | Technical Learning Curve | Team members unfamiliar with technologies like barcode scanning or deployment | Developers | 50% | H | R-E04 | - Allocate time for training\n- Assign tasks based on strengths | Ongoing |
+| 5 | Limited Communication with Stakeholders | Delays or misunderstandings due to irregular communication with the gmach representative | Liaison Officer | 55% | H | R-E05 | - Appoint a contact person for updates\n- Set weekly sync meetings with the client | Started |
 
 
 ## Risk Code Legend
