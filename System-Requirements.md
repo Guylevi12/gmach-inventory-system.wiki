@@ -23,7 +23,6 @@
 ### 📅 Booking Management
 - Managers shall be able to create, approve, and manage bookings for upcoming events.
 - Each booking shall include the event date, item list, and the user’s contact number.
-- A confirmation message shall be sent via SMS upon booking approval.
 - Booking history shall be searchable by date and user.
 
 ---
