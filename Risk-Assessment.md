@@ -2,11 +2,11 @@
 
 | Sort | Name | Description / Impact | Owner | Prob (%) | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan | Status |
 |------|------|-----------------------|--------|-----------|-------------------|------------|-------------------------------------|---------|
-| 1 | Unclear Requirements | Misunderstanding client needs may lead to incorrect system features | Team Lead | 70% | VH | R-E01 | - Schedule regular meetings with the client\n- Confirm expectations via documented summaries | In progress |
+| 1 | Unclear Requirements | Misunderstanding client needs may lead to incorrect system features | All team members | 70% | VH | R-E01 | - Schedule regular meetings with the client\n- Confirm expectations via documented summaries | In progress |
 | 2 | Team Coordination Issues | Lack of coordination may delay task completion and reduce productivity | All team members | 60% | H | R-E02 | - Use shared task board (GitHub) and Weekly meetings for alignment and updates | Not yet implemented |
 | 3 | Academic Overload | Upcoming exams or coursework might interfere with project deadlines | All team members | 80% | M | R-E03 | - Adjust timeline with buffer\n- Allocate tasks based on availability | Identified |
 | 4 | Technical Learning Curve | Team members unfamiliar with technologies like barcode scanning or deployment | All team members | 50% | H | R-E04 | - Allocate time for training\n- Assign tasks based on strengths | Ongoing |
-| 5 | Limited Communication with Stakeholders | Delays or misunderstandings due to irregular communication with the gmach representative | Liaison Officer | 55% | H | R-E05 | - Appoint a contact person for updates\n- Set weekly sync meetings with the client | Started |
+| 5 | Limited Communication with Stakeholders | Delays or misunderstandings due to irregular communication with the gmach representative | All team members | 55% | H | R-E05 | - Appoint a contact person for updates\n- Set weekly sync meetings with the client | Started |
 
 
 ## Risk Code Legend
