@@ -3,7 +3,6 @@
 ## Functional Requirements
 
 ### Authentication and Authorization
-- המערכת תאפשר התחברות ומתן הרשאות מתאימות
 - System shall provide login functionality and appropriate permissions management
 - Two-level management system (Administrative and Gmach managers)
 
