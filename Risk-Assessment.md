@@ -1,4 +1,4 @@
-# Risk Management Plan - Gmach Management System (Early Stage)
+# Risk Management - Gmach Management System (Early Stage)
 
 | Sort | Name | Description / Impact | Owner | Prob (%) | Impact (L,M,H,VH) | Risk Code | Mitigation Plan / Contingency Plan | Status |
 |------|------|-----------------------|--------|-----------|-------------------|------------|-------------------------------------|---------|
