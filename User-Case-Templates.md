@@ -24,7 +24,7 @@ The system validates the credentials.
 If valid, the user is redirected to their respective dashboard.
 
 Alternate Flows:
-User is logging in from a new device → The system may require additional authentication (e.g., security question, OTP).
+Logging in from a new device → The system may require additional authentication (e.g., security question, OTP).
 
 Exception Flows:
 Invalid credentials entered → The system displays an error message.
@@ -49,14 +49,14 @@ The manager navigates to the "Manage Gmach Managers" page.
 
 The manager views the list of existing Gmach managers.
 
-The manager can add a new manager by entering details.
+The manager adds a new manager by entering details.
 
-The manager can edit or remove an existing manager.
+The manager edits or removes an existing manager.
 
 The system updates the database accordingly.
 
 Alternate Flows:
-Manager tries to add a duplicate user → The system notifies that the manager already exists.
+Attempt to add a duplicate user → The system notifies that the manager already exists.
 
 Exception Flows:
 Database error occurs → The system notifies the user and suggests trying again later.
@@ -72,19 +72,22 @@ Actors:
 Gmach Manager
 
 Preconditions:
-The manger is logged in.
+The manager is logged in.
 
 Basic Flow:
-1. The manger navigates to the "Mange Products" section.
-2. The manager adds,edits,or removes a product.
-3. The system updates the product list in the database.
-4. The system confirms the change.
+The manager navigates to the "Manage Products" section.
+
+The manager adds, edits, or removes a product.
+
+The system updates the product list in the database.
+
+The system confirms the change.
 
 Alternate Flows:
-Manager uploads an incorrect product image -> The system prompts for a valid image format.
+Manager uploads an incorrect product image → The system prompts for a valid image format.
 
 Exception Flows:
-Database connection issue -> The system notifies the user.
+Database connection issue → The system notifies the user.
 
 Post Conditions:
 The product inventory is successfully updated.
