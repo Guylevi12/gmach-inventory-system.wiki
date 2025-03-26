@@ -22,8 +22,7 @@ Welcome to the Gmach Management System project wiki! This system is designed to 
 ## Getting Started
 1. Check the [Project Overview](./Project-Overview) for background information
 2. Review the [System Requirements](./System-Requirements) for detailed specifications
-3. Understand the system design in [Architecture Design](./Architecture-Design)
-4. Review potential risks in [Risk Assessment](./Risk-Assessment)
+3. Review potential risks in [Risk Assessment](./Risk-Assessment)
 
 ## Contact
 For any questions or concerns, please open an issue in the GitHub repository.
