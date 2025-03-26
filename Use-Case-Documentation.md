@@ -3,15 +3,15 @@
 ![Use Case Diagram] (https://github.com/user-attachments/assets/03b3f0a1-f20e-4778-a991-cf99d324279f)
 
 ## System Actors
-1. **Administrative Manager (מנהל אדמיניסטרטיבי)**
+1. **Administrative Manager **
    - Primary system administrator
    - Has full system access and management capabilities
 
-2. **Gmach Manager (מנהל גמ"ח)**
+2. **Gmach Manager **
    - Handles day-to-day operations
    - Manages inventory and bookings
 
-3. **Gmach User (משתמש גמ"ח)**
+3. **Gmach User **
    - Borrows items from the Gmach
    - Views available items and makes reservations
 
@@ -21,12 +21,12 @@
 ## Use Cases
 
 ### Administrative Manager Use Cases
-1. **Gmach Manager Management (ניהול מנהלי גמ"ח)**
+1. **Gmach Manager Management **
    - Add/remove Gmach managers
    - Manage manager permissions
    - View manager activities
 
-2. **Product Management (ניהול מוצרים)**
+2. **Product Management **
    - Add new products to inventory
    - Update product information
    - Manage product categories
@@ -35,44 +35,44 @@
    - Secure system access
    - Role-based authentication
 
-4. **Product Scanning (סריקת מוצרים)**
+4. **Product Scanning **
    - Scan product barcodes
    - Update inventory via scanning
 
-5. **History View (היסטוריה המחנה)**
+5. **History View **
    - View system history
    - Access audit logs
 
 ### Gmach Manager Use Cases
-1. **Login (התחברות)**
+1. **Login **
    - Manager-level system access
    - Restricted permissions
 
-2. **Order Verification (אימות הזמנה)**
+2. **Order Verification **
    - Verify order details
    - Check availability
-   - Extends to SMS verification (אישור הזמנה במייל)
+   - Extends to SMS verification 
 
-3. **Product Lending (השאלת מוצרים)**
+3. **Product Lending **
    - Process item lending
    - Track item status
    - Manage returns
 
-4. **Catalog Display (צפיה בקטלוג)**
+4. **Catalog Display **
    - View available items
    - Check item status
    - View lending history
 
 ### Gmach User Use Cases
-1. **Login (התחברות)**
+1. **Login **
    - Basic user access
    - View personal lending history
 
-2. **Product Lending (השאלת מוצרים)**
+2. **Product Lending **
    - Request items
    - View available items
 
-3. **Catalog Display (צפיה בקטלוג)**
+3. **Catalog Display **
    - Browse available items
    - View item details
 
