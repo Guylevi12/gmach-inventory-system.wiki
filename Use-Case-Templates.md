@@ -1,3 +1,6 @@
+![Use Case Diagram] (https://github.com/user-attachments/assets/ff5197a4-d3fb-4d07-893c-970250bcb1e2)
+
+
 # 1. Use Case: Login
 Brief Description:
 This use case describes the process by which a user logs into the system with appropriate credentials.
