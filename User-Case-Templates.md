@@ -1,4 +1,4 @@
-1. Use Case: Login
+# 1. Use Case: Login
 Brief Description:
 This use case describes the process by which a user logs into the system with appropriate credentials.
 
@@ -34,7 +34,7 @@ Exception Flows:
 Post Conditions:
 * The user is successfully logged into the system with the correct role-based access.
 
-2. Use Case: Gmach Manager Management
+# 2. Use Case: Gmach Manager Management
 Brief Description:
 This use case allows the administrative manager to add, remove, and manage Gmach managers.
 
@@ -64,7 +64,7 @@ Exception Flows:
 Post Conditions:
 * The list of Gmach managers is updated successfully.
 
-3. Use Case: Product Management
+# 3. Use Case: Product Management
 Brief Description:
 This use case allows Gmach managers to manage the inventory of products available for lending.
 
@@ -92,7 +92,7 @@ Exception Flows:
 Post Conditions:
 * The product inventory is successfully updated.
 
-4. Use Case: Product Scanning
+# 4. Use Case: Product Scanning
 Brief Description:
 This use case describes how a manager can scan barcodes to retrieve product details.
 
@@ -116,7 +116,7 @@ Exception Flows:
 Post Conditions:
 * The product details are successfully retrieved.
 
-5. Use Case: Order History
+# 5. Use Case: Order History
 Brief Description:
 This use case allows Gmach managers to view past lending transactions.
 
@@ -140,7 +140,7 @@ Exception Flows:
 Post Conditions:
 * The manager can review past orders.
 
-6. Use Case: Order Approval
+# 6. Use Case: Order Approval
 Brief Description:
 This use case describes how a manager approves or rejects lending requests.
 
@@ -166,7 +166,7 @@ Exception Flows:
 Post Conditions:
 * The order is successfully processed.
 
-7. Use Case: Lending Products
+# 7. Use Case: Lending Products
 Brief Description:
 This use case describes how a Gmach manager lends products to users.
 
@@ -192,7 +192,7 @@ Exception Flows:
 Post Conditions:
 * The product is marked as borrowed.
 
-8. Use Case: Viewing Product Catalog
+# 8. Use Case: Viewing Product Catalog
 Brief Description:
 This use case describes how Gmach users can browse available products.
 
