@@ -23,7 +23,6 @@ The Gmach Management System is being developed for the Sharabi Family Gmach - Ch
 
 ### Out of Scope
 - Payment processing
-- Direct user access (in initial phase)
 - Mobile app for end users
 - Integration with external systems
 
