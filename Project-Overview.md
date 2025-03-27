@@ -38,9 +38,9 @@ The Gmach Management System is being developed for the Sharabi Family Gmach - Ch
    - Basic reporting
 
 3. Gmach User
-   * View product catalog
-   * Submit booking requests
-   * No system configuration access
+* View product catalog  
+* Submit booking requests  
+* Login only – no access to management or configuration features
 
 ## Timeline
 - Phase 1: Core System Development (Q1-Q2 2025)
