@@ -37,6 +37,11 @@ The Gmach Management System is being developed for the Sharabi Family Gmach - Ch
    - Booking management
    - Basic reporting
 
+3. Gmach User
+   * View product catalog
+   * Submit booking requests
+   * No system configuration access
+
 ## Timeline
 - Phase 1: Core System Development (Q1-Q2 2025)
 - Phase 2: Testing and Refinement (Q3 2025)
