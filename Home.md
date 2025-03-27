@@ -6,7 +6,7 @@ Welcome to the Gmach Management System project wiki! This system is designed to 
 - [Project Overview](./Project-Overview)
 - [System Requirements](./System-Requirements)
 - [Risk Assessment](./Risk-Assessment)
-- [Use Case Documentation](./Use-Case-Documentation)
+- [Use Case Diagram](./Use-Case-Diagram)
 - [Use Case Templates](./Use-Case-Templates)
 
 ## Project Status
