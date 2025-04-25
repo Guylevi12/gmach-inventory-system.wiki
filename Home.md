@@ -4,7 +4,7 @@ Welcome to the Gmach Management System project wiki! This system is designed to 
 
 ## Quick Navigation
 - [Project Overview](./Project-Overview)
-- [Design & Architecture](./Design and Architecture)
+- [Design & Architecture](./Design-and-Architecture)
 - [System Requirements](./System-Requirements)
 - [Risk Assessment](./Risk-Assessment)
 - [Use Case Diagram](./Use-Case-Diagram)
