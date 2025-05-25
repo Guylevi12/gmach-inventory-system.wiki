@@ -1,1 +1,1 @@
-[gmach_test_plan_template.docx](https://github.com/user-attachments/files/20431375/gmach_test_plan_template.docx)
+![Screenshot 2025-05-25 175515](https://github.com/user-attachments/assets/367eaf6f-004e-4f8f-9ce6-e17ab0d44f02)
