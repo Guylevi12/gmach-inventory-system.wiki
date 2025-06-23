@@ -1,4 +1,4 @@
-שלום וברוכים הבאים,
+### שלום וברוכים הבאים,
 
 אנחנו צוות הפיתוח של מערכת ניהול ההשאלות לגמ"ח – פרויקט שנבנה במסגרת הקורס הנדסת תוכנה למען הקהילה במכללת עזריאלי להנדסה.
 
@@ -37,7 +37,7 @@
 העלאת תמונות של פריטים מהמחשב ומהטלפון: בדקנו תמיכה בהעלאת תמונות ללא צורך באחסון פרטי או בתשלום. השתמשנו בשירות Cloudinary, שמחזיר קישור לתמונה באופן אוטומטי לאחר ההעלאה – כך שהתהליך מהיר, מאובטח וללא עלויות.
 
 
-Welcome!
+### Welcome!
 We are the development team behind the Gmach Loan Management System – a project built as part of the course Software Engineering for the Community at Azrieli College of Engineering.
 
 The system was developed for the “Simchat Zekaniti” Gmach, founded by Pnina about 10 years ago in memory of her grandparents – Avraham and Esther Liben, among the founders of the kibbutz. The Gmach began operating from her private home, and later moved to a designated building renovated and allocated by the kibbutz.
