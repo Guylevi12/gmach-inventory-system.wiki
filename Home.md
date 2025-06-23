@@ -10,7 +10,8 @@ Welcome to the Gmach Management System project wiki! This system is designed to 
 - [Risk Assessment](./Risk-Assessment)
 - [Use Case Diagram](./Use-Case-Diagram)
 - [Use Case Templates](./Use-Case-Templates)
-- [Lessons Learned](Lessons-Learned)
+- [Lessons Learned](./Lessons-Learned)
+- [About the Project](./About-the-Projects)
 
 ## Project Status
 🚀 Currently in development
