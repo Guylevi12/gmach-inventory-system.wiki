@@ -12,7 +12,7 @@ Welcome to the Gmach Management System project wiki! This system is designed to 
 - [Use Case Templates](./Use-Case-Templates)
 - [Lessons Learned](./Lessons-Learned)
 - [About the Project](./About-the-Projects)
-- [Summary document for non-profit organizations] (./Summary)
+- [Summary document for non-profit organizations](./Summary)
 
 ## Project Status
 🚀 Currently in development
