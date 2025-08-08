@@ -1,7 +1,7 @@
 # Unit Tests
 
 ## 🧪 Testing Strategy Overview
-The Gmach Management System employs comprehensive unit testing to ensure reliability, security, and functionality across all system components. Our testing strategy covers product management, order processing, inventory control, and user authentication with a focus on critical user journeys, data integrity, and role-based access control.
+The Gmach Management System employs comprehensive unit testing to ensure reliability, security, and functionality across all system components. Our testing strategy covers product management, order processing, inventory control, user authentication, and data management with a focus on critical user journeys, data integrity, and role-based access control.
 
 ---
 
@@ -9,6 +9,7 @@ The Gmach Management System employs comprehensive unit testing to ensure reliabi
 - **Product Management & Inventory** (Tests UT001–UT005)
 - **Order Processing & Management** (Tests UT006–UT012)
 - **User Authentication & System Validation** (Tests UT013–UT015)
+- **Data Management & Export** (Tests UT016–UT017)
 
 ---
 
@@ -349,3 +350,57 @@ The Gmach Management System employs comprehensive unit testing to ensure reliabi
 - Regular User: Access denied to admin functions
 - Clear permission error messages
 - Security boundaries maintained
+
+---
+
+## 📊 Data Management & Export Tests
+
+### UT016: Admin Creates New User Account
+**Component:** User Management System  
+**User Role:** Administrator  
+**Pre-Condition:** Admin is logged in with user creation privileges  
+
+**Test Steps:**
+1. Navigate to user management section
+2. Click "Add New User" button
+3. Fill in required user fields (name, email, role)
+4. Select user role: "Staff Member"
+5. Click "Create User" button
+6. Verify confirmation message displayed
+
+**Test Data (Inputs):**
+- Name: "Sarah Johnson"
+- Email: sarah.johnson@gmach.com
+- Role: Staff Member
+- Password: Auto-generated secure password
+
+**Expected Results:**
+- User account created successfully
+- Confirmation email sent to new user
+- User appears in user management list
+- Appropriate role permissions assigned
+- Activity logged in audit trail
+
+### UT017: Admin Exports Data to Excel
+**Component:** Data Export System  
+**User Role:** Administrator  
+**Pre-Condition:** Admin is logged in, products and orders exist in system  
+
+**Test Steps:**
+1. Navigate to inventory management
+2. Select data for export (products/orders)
+3. Click "Export to Excel" button
+4. Choose export format (.xlsx)
+5. Download and verify file contents
+
+**Test Data (Inputs):**
+- Export Selection: All products and recent orders
+- Format: .xlsx
+- Include Fields: Product Name, Quantity, Customer Name, Order Status, Date
+
+**Expected Results:**
+- Excel file downloads successfully
+- Correct data exported with proper formatting
+- Product quantities and order details formatted correctly
+- No sensitive data (passwords) included in export
+- File structure matches system data schema
