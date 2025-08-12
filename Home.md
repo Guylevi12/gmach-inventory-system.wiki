@@ -18,7 +18,6 @@ Welcome to the Gmach Management System project wiki! This system is designed to 
 🚀 Currently in development
 
 ## Key Features
-- Multi-language support (Hebrew, English, Arabic)
 - Barcode scanning integration
 - Event scheduling and conflict prevention
 - Inventory management
